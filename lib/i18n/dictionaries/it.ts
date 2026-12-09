@@ -25,7 +25,7 @@ export const it: Dictionary = {
     titleLine2: 'Partnership più solide.',
     description:
       'MINERVA connette le aziende sulla base della compatibilità reale tra valori, competenze e obiettivi di crescita. Scopri opportunità che non troveresti da solo.',
-    ctaPrimary: 'Esplora la piattaforma',
+    ctaPrimary: 'Accedi',
     ctaSecondary: 'Scopri i piani',
     ctaHowTo: 'Come iscriversi',
   },
@@ -470,7 +470,7 @@ export const it: Dictionary = {
         icon: '/assets/icons/plan-free.svg',
         description: 'Perfetto per scoprire le aziende e capire il tuo potenziale di compatibilità.',
         price: '€0',
-        cta: { label: 'Inizia', href: '#cta', variant: 'outline' },
+        cta: { label: 'Accedi alla piattaforma', href: 'https://app.minerva-app.website/login', variant: 'outline' },
         featuresTitle: 'Include:',
         features: [
           'Profilo aziendale verificato',

@@ -25,7 +25,7 @@ export const en: Dictionary = {
     titleLine2: 'Stronger partnerships.',
     description:
       "MINERVA connects companies based on real compatibility across values, capabilities, and growth goals. Discover opportunities you wouldn't find on your own.",
-    ctaPrimary: 'Explore platform',
+    ctaPrimary: 'Log in',
     ctaSecondary: 'View plans',
     ctaHowTo: 'How to sign up',
   },
@@ -470,7 +470,7 @@ export const en: Dictionary = {
         icon: '/assets/icons/plan-free.svg',
         description: 'Perfect for discovering companies and understanding your compatibility potential.',
         price: '€0',
-        cta: { label: 'Start', href: '#cta', variant: 'outline' },
+        cta: { label: 'Log in to the platform', href: 'https://app.minerva-app.website/login', variant: 'outline' },
         featuresTitle: 'Includes:',
         features: [
           'Verified company profile',
