@@ -3,7 +3,7 @@
 import { useI18n } from '@/lib/i18n/client';
 import type { Plan } from '@/lib/i18n/types';
 
-const CTA_BASE = 'inline-flex items-center justify-center h-11 px-9 rounded-full text-[0.9375rem] font-semibold';
+const CTA_BASE = 'inline-flex items-center justify-center h-11 px-6 rounded-full text-[0.9375rem] font-semibold whitespace-nowrap';
 const CTA_VARIANT = {
   outline: 'border border-border-strong bg-surface text-fg hover:bg-surface-alt transition-colors',
   solid: 'bg-fg text-bg hover:opacity-90 transition-opacity',
@@ -21,7 +21,7 @@ export function PlanCard({ plan }: { plan: Plan }) {
       <p className="text-fg-muted text-[0.9375rem] leading-relaxed mb-5 lg:mb-6">{plan.description}</p>
 
       <div className="flex items-center justify-between gap-3 mb-5 lg:mb-6">
-        <div className="flex items-baseline gap-1">
+        <div className="flex items-baseline gap-1 shrink-0 whitespace-nowrap">
           <span className="text-2xl lg:text-[32px] font-medium text-fg leading-none">{plan.price}</span>
           <span className="text-sm text-fg-muted">{dict.pricing.perMonth}</span>
         </div>
