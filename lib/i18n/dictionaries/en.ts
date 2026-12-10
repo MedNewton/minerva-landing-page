@@ -702,30 +702,70 @@ export const en: Dictionary = {
     matching: {
       title: 'How we pick your matches',
       intro:
-        'For every pair of companies we compute a compatibility score from 0 to 100 that combines four areas. Every field you fill in feeds at least one of them.',
+        'For every pair of companies we compute a compatibility score from 0 to 100 that combines three areas. Every field you fill in feeds at least one of them.',
       pillars: [
         {
-          label: 'Business fit',
-          weight: 30,
-          body: 'How well your offering answers what the other company is looking for, and the other way round: goals, industry, size, region and offering description.',
-        },
-        {
-          label: 'Market',
-          weight: 25,
-          body: 'Whether you work in nearby markets: industries served, type of customers, regions and model (product or service, businesses or consumers).',
+          label: 'Sector',
+          weight: 60,
+          body: "Whether the other company is in the sector you look for in your goals, and whether it looks for yours. What you look for counts most. Region and the offer description count too.",
         },
         {
           label: 'Values',
           weight: 25,
-          body: 'Whether you work in a similar way: company values, sustainability, mission and vision, certifications and awards.',
+          body: 'Whether you work in a similar way: company values, sustainability, welfare, mission and vision, certifications and awards.',
         },
         {
-          label: 'Organisation',
-          weight: 20,
-          body: 'Whether you are compatible in size and structure: headcount, revenue band and departments.',
+          label: 'Trust',
+          weight: 15,
+          body: "How complete and verifiable the other company's profile is: VAT number, region, certifications and awards.",
         },
       ],
       note: 'Missing data never counts against you: that item is simply left out of the calculation. Your industry comes from the category you choose, not from the ATECO code.',
+    },
+    availability: {
+      title: 'Availability and calls',
+      intro:
+        'Every company can say when it is available for a call. Visitors to your profile see the days and hours and, with Book a meeting, can only pick times that are still free. If you set nothing, whoever contacts you can suggest any time.',
+      set: {
+        title: 'How to set your availability',
+        steps: [
+          'On MINERVA open Calendar and press "Your availability".',
+          'Tick the days when you can take calls and choose a start and end time for each, in Italian time.',
+          'Press Save. The hours apply to the whole company and you can change them at any time.',
+        ],
+      },
+      google: {
+        title: 'Connecting Google Calendar',
+        steps: [
+          'In the same window, or in the Digital presence section of the company profile, press Connect next to Google Calendar.',
+          'Choose your Google account and allow MINERVA to see when you are busy and to add events.',
+          'You come back to MINERVA with "Connected" and your address. You can disconnect it from there too.',
+        ],
+        note: 'MINERVA only reads whether a time is free or busy, never the titles or details of your appointments. Booked calls appear in the Google Calendar of the companies that connected one, and disappear if cancelled. Outlook will follow.',
+      },
+      see: {
+        title: 'What people who want to meet you see',
+        steps: [
+          'Your profile shows a "Call availability" box with the days and hours.',
+          'Whoever presses "Book a meeting" picks a day and sees the free times, every half hour. Times outside your hours, calls already booked and, if connected, the events in your Google Calendar are left out.',
+          'They pick a time and a platform (Jitsi, Google Meet, Teams or Zoom) and send. You get a notification and the call appears in your Calendar.',
+        ],
+      },
+      example: {
+        label: 'How it looks',
+        cardTitle: 'Call availability',
+        days: [
+          { day: 'Monday', hours: '09:00–13:00' },
+          { day: 'Wednesday', hours: '14:00–18:00' },
+          { day: 'Friday', hours: '09:00–13:00' },
+        ],
+        calendarLine: 'Google Calendar connected: busy times cannot be booked.',
+        pickerLabel: 'Book a meeting · Monday',
+        slots: ['09:00', '09:30', '10:00', '10:30', '11:00', '11:30', '12:00', '12:30'],
+        busy: ['10:00', '10:30'],
+        busyLegend: 'Busy in Google Calendar',
+        freeLegend: 'Bookable',
+      },
     },
     members: {
       title: 'Up to 50 people per company',

@@ -171,6 +171,24 @@ export interface HowToGuide {
     pillars: MatchPillar[];
     note: string;
   };
+  availability: {
+    title: string;
+    intro: string;
+    set: { title: string; steps: string[] };
+    google: { title: string; steps: string[]; note: string };
+    see: { title: string; steps: string[] };
+    example: {
+      label: string;
+      cardTitle: string;
+      days: { day: string; hours: string }[];
+      calendarLine: string;
+      pickerLabel: string;
+      slots: string[];
+      busy: string[];
+      busyLegend: string;
+      freeLegend: string;
+    };
+  };
   members: {
     title: string;
     body: string;
