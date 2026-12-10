@@ -745,6 +745,7 @@ export const en: Dictionary = {
         ],
         note: 'MINERVA only reads whether a time is free or busy, never the titles or details of your appointments. Booked calls appear in the Google Calendar of the companies that connected one, and disappear if cancelled. Outlook will follow.',
       },
+      videoTitle: 'Video: availability, Google Calendar and booking a call, step by step',
       see: {
         title: 'What people who want to meet you see',
         steps: [

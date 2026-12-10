@@ -177,6 +177,7 @@ export interface HowToGuide {
     set: { title: string; steps: string[] };
     google: { title: string; steps: string[]; note: string };
     see: { title: string; steps: string[] };
+    videoTitle: string;
     example: {
       label: string;
       cardTitle: string;

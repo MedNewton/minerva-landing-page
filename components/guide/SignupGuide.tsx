@@ -5,7 +5,7 @@ import { Container } from '@/components/ui/Container';
 import { Eyebrow } from '@/components/ui/Eyebrow';
 import { ArrowRightIcon, CheckIcon } from '@/components/ui/icons';
 import { GuideVideo } from '@/components/guide/GuideVideo';
-import { APP_LINKS, SIGNUP_VIDEO } from '@/lib/guide';
+import { APP_LINKS, AVAILABILITY_VIDEO, SIGNUP_VIDEO } from '@/lib/guide';
 import { getDictionary } from '@/lib/i18n';
 import type { Locale } from '@/lib/i18n/config';
 import type { HowToGuide, SignupPathCard } from '@/lib/i18n/types';
@@ -151,6 +151,13 @@ export function SignupGuide({ locale }: { locale: Locale }) {
 
               {/* 5 · Availability and calls */}
               <Section id={SECTION_IDS[4]} title={t.availability.title} intro={t.availability.intro}>
+                <div className="mb-6 [&>figure]:mt-0">
+                  <GuideVideo
+                    videoUrl={AVAILABILITY_VIDEO[locale]?.url}
+                    poster={AVAILABILITY_VIDEO[locale]?.poster}
+                    title={t.availability.videoTitle}
+                  />
+                </div>
                 <div className="grid gap-4">
                   <StepCard title={t.availability.set.title} steps={t.availability.set.steps} />
                   <StepCard title={t.availability.google.title} steps={t.availability.google.steps}>
