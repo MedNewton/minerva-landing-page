@@ -706,30 +706,70 @@ export const it: Dictionary = {
     matching: {
       title: 'Come scegliamo i match',
       intro:
-        'Per ogni coppia di aziende calcoliamo un punteggio di compatibilità da 0 a 100, unendo quattro aree. Ogni campo che compili alimenta almeno una di queste aree.',
+        'Per ogni coppia di aziende calcoliamo un punteggio di compatibilità da 0 a 100, unendo tre aree. Ogni campo che compili alimenta almeno una di queste aree.',
       pillars: [
         {
-          label: 'Affinità di business',
-          weight: 30,
-          body: "Quanto la tua offerta risponde a ciò che l'altra azienda cerca, e viceversa: obiettivi, settore, dimensione, regione e descrizione dell'offerta.",
-        },
-        {
-          label: 'Mercato',
-          weight: 25,
-          body: 'Se operate in mercati vicini: settori serviti, tipo di clienti, regioni e modello (prodotto o servizio, aziende o privati).',
+          label: 'Settore',
+          weight: 60,
+          body: "Se l'altra azienda è nel settore che cerchi nei tuoi obiettivi, e se lei cerca il tuo. Conta di più quello che cerchi tu. Pesano anche regione e descrizione dell'offerta.",
         },
         {
           label: 'Valori',
           weight: 25,
-          body: 'Se lavorate in modo simile: valori aziendali, sostenibilità, mission e vision, certificazioni e premi.',
+          body: 'Se lavorate in modo simile: valori aziendali, sostenibilità, welfare, mission e vision, certificazioni e premi.',
         },
         {
-          label: 'Organizzazione',
-          weight: 20,
-          body: 'Se siete compatibili per dimensione e struttura: numero di dipendenti, fascia di fatturato e reparti.',
+          label: 'Affidabilità',
+          weight: 15,
+          body: "Quanto è completo e verificabile il profilo dell'altra azienda: partita IVA, regione, certificazioni e premi.",
         },
       ],
       note: "Un dato mancante non ti penalizza: quella voce semplicemente non entra nel calcolo. Il settore viene dalla categoria che scegli, non dal codice ATECO.",
+    },
+    availability: {
+      title: 'Disponibilità e call',
+      intro:
+        'Ogni azienda può indicare quando è disponibile per una call. Chi visita il tuo profilo vede giorni e orari e, con Prenota un meeting, sceglie solo tra gli orari ancora liberi. Se non indichi nulla, chi ti contatta può proporre qualsiasi orario.',
+      set: {
+        title: 'Come indichi le tue disponibilità',
+        steps: [
+          'Su MINERVA apri Calendario e premi "Le tue disponibilità".',
+          "Spunta i giorni in cui puoi fare call e scegli per ognuno l'orario di inizio e di fine, in ora italiana.",
+          "Premi Salva. Le fasce valgono per tutta l'azienda e puoi cambiarle quando vuoi.",
+        ],
+      },
+      google: {
+        title: 'Collegare Google Calendar',
+        steps: [
+          'Nella stessa finestra, oppure nella sezione Presenza digitale del profilo aziendale, premi Collega accanto a Google Calendar.',
+          'Scegli il tuo account Google e consenti a MINERVA di vedere quando sei occupato e di aggiungere eventi.',
+          'Torni su MINERVA con la scritta "Collegato" e il tuo indirizzo. Da lì puoi anche scollegarlo.',
+        ],
+        note: 'MINERVA legge solo se un orario è libero o occupato, non i titoli o i dettagli dei tuoi appuntamenti. Le call prenotate compaiono nel Google Calendar delle aziende che lo hanno collegato e spariscono se vengono annullate. Outlook arriverà più avanti.',
+      },
+      see: {
+        title: 'Cosa vede chi ti vuole incontrare',
+        steps: [
+          'Sul tuo profilo compare il riquadro "Disponibilità per le call", con giorni e orari.',
+          'Chi preme "Prenota un meeting" sceglie il giorno e vede gli orari liberi, a intervalli di mezz\'ora. Restano fuori gli orari esterni alle tue fasce, le call già fissate e, se lo hai collegato, gli impegni del tuo Google Calendar.',
+          'Sceglie orario e piattaforma (Jitsi, Google Meet, Teams o Zoom) e invia. Ricevi una notifica e la call compare nel tuo Calendario.',
+        ],
+      },
+      example: {
+        label: 'Come appare',
+        cardTitle: 'Disponibilità per le call',
+        days: [
+          { day: 'Lunedì', hours: '09:00–13:00' },
+          { day: 'Mercoledì', hours: '14:00–18:00' },
+          { day: 'Venerdì', hours: '09:00–13:00' },
+        ],
+        calendarLine: 'Calendario Google collegato: gli orari già occupati non sono prenotabili.',
+        pickerLabel: 'Prenota un meeting · lunedì',
+        slots: ['09:00', '09:30', '10:00', '10:30', '11:00', '11:30', '12:00', '12:30'],
+        busy: ['10:00', '10:30'],
+        busyLegend: 'Occupato nel Google Calendar',
+        freeLegend: 'Prenotabile',
+      },
     },
     members: {
       title: 'Fino a 50 persone per azienda',

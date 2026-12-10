@@ -8,12 +8,20 @@ import { GuideVideo } from '@/components/guide/GuideVideo';
 import { APP_LINKS, SIGNUP_VIDEO } from '@/lib/guide';
 import { getDictionary } from '@/lib/i18n';
 import type { Locale } from '@/lib/i18n/config';
-import type { SignupPathCard } from '@/lib/i18n/types';
+import type { HowToGuide, SignupPathCard } from '@/lib/i18n/types';
 
 /** Shades of the accent for the four score pillars, strongest share first. */
 const PILLAR_SHADES = [1, 0.72, 0.48, 0.28];
 
-const SECTION_IDS = ['documenti', 'ateco', 'iscrizione-veloce', 'match', 'membri', 'azienda-o-collaboratore'] as const;
+const SECTION_IDS = [
+  'documenti',
+  'ateco',
+  'iscrizione-veloce',
+  'match',
+  'disponibilita',
+  'membri',
+  'azienda-o-collaboratore',
+] as const;
 
 /**
  * "How to sign up" guide: a document-style page in the legal pages' frame
@@ -27,6 +35,7 @@ export function SignupGuide({ locale }: { locale: Locale }) {
     t.ateco.title,
     t.quick.title,
     t.matching.title,
+    t.availability.title,
     t.members.title,
     t.paths.title,
   ];
@@ -140,8 +149,22 @@ export function SignupGuide({ locale }: { locale: Locale }) {
                 <p className="body-md text-fg-muted mt-4">{t.matching.note}</p>
               </Section>
 
-              {/* 5 · Members */}
-              <Section id={SECTION_IDS[4]} title={t.members.title} intro={t.members.body}>
+              {/* 5 · Availability and calls */}
+              <Section id={SECTION_IDS[4]} title={t.availability.title} intro={t.availability.intro}>
+                <div className="grid gap-4">
+                  <StepCard title={t.availability.set.title} steps={t.availability.set.steps} />
+                  <StepCard title={t.availability.google.title} steps={t.availability.google.steps}>
+                    <p className="mt-4 border-l-2 border-accent pl-4 text-[0.9375rem] leading-relaxed text-fg-muted">
+                      {t.availability.google.note}
+                    </p>
+                  </StepCard>
+                  <StepCard title={t.availability.see.title} steps={t.availability.see.steps} />
+                </div>
+                <AvailabilityExample example={t.availability.example} />
+              </Section>
+
+              {/* 6 · Members */}
+              <Section id={SECTION_IDS[5]} title={t.members.title} intro={t.members.body}>
                 <ul className="grid gap-3 sm:grid-cols-3">
                   {t.members.roles.map((role) => (
                     <li key={role.name} className="rounded-xl border border-border bg-surface p-4">
@@ -152,8 +175,8 @@ export function SignupGuide({ locale }: { locale: Locale }) {
                 </ul>
               </Section>
 
-              {/* 6 · Company vs collaborator */}
-              <Section id={SECTION_IDS[5]} title={t.paths.title} intro={t.paths.intro}>
+              {/* 7 · Company vs collaborator */}
+              <Section id={SECTION_IDS[6]} title={t.paths.title} intro={t.paths.intro}>
                 <div className="grid gap-4 md:grid-cols-2">
                   <PathCard card={t.paths.company} labels={t.paths.labels} />
                   <PathCard card={t.paths.collaborator} labels={t.paths.labels} />
@@ -201,6 +224,74 @@ function Section({ id, title, intro, children }: { id: string; title: string; in
       <p className="body-md text-fg-muted mb-6">{intro}</p>
       {children}
     </section>
+  );
+}
+
+function StepCard({ title, steps, children }: { title: string; steps: string[]; children?: ReactNode }) {
+  return (
+    <div className="rounded-xl border border-border bg-surface p-5 sm:p-6">
+      <h3 className="text-base font-semibold text-fg mb-4">{title}</h3>
+      <ol className="space-y-3">
+        {steps.map((step, i) => (
+          <li key={step} className="flex gap-3 text-[0.9375rem] leading-relaxed text-fg">
+            <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-border-strong font-mono text-xs text-fg-muted">
+              {i + 1}
+            </span>
+            <span>{step}</span>
+          </li>
+        ))}
+      </ol>
+      {children}
+    </div>
+  );
+}
+
+/** A static picture of the profile box and the booking times, mirroring the app. */
+function AvailabilityExample({ example }: { example: HowToGuide['availability']['example'] }) {
+  return (
+    <div className="mt-6">
+      <p className="text-xs font-medium uppercase tracking-[0.12em] text-fg-subtle mb-3">{example.label}</p>
+      <div className="grid gap-4 md:grid-cols-2">
+        <div className="rounded-xl border border-border bg-surface p-5 sm:p-6">
+          <p className="text-base font-semibold text-fg mb-3">{example.cardTitle}</p>
+          <dl className="grid grid-cols-[max-content_max-content] gap-x-6 gap-y-1.5 text-[0.9375rem]">
+            {example.days.map((d) => (
+              <div key={d.day} className="contents">
+                <dt className="text-fg-muted">{d.day}</dt>
+                <dd className="font-medium text-fg">{d.hours}</dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-4 text-sm leading-relaxed text-fg-muted">{example.calendarLine}</p>
+        </div>
+        <div className="rounded-xl border border-border bg-surface p-5 sm:p-6">
+          <p className="text-base font-semibold text-fg mb-3">{example.pickerLabel}</p>
+          <ul className="grid grid-cols-4 gap-2">
+            {example.slots.map((slot) => {
+              const busy = example.busy.includes(slot);
+              return (
+                <li
+                  key={slot}
+                  className={`rounded-lg border py-2 text-center font-mono text-sm ${busy ? 'border-dashed border-border text-fg-subtle line-through' : 'border-border-strong text-fg'}`}
+                >
+                  {slot}
+                </li>
+              );
+            })}
+          </ul>
+          <div className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm text-fg-muted">
+            <span className="inline-flex items-center gap-2">
+              <span className="h-3 w-3 rounded border border-border-strong" aria-hidden="true" />
+              {example.freeLegend}
+            </span>
+            <span className="inline-flex items-center gap-2">
+              <span className="h-3 w-3 rounded border border-dashed border-border" aria-hidden="true" />
+              {example.busyLegend}
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
   );
 }
 
