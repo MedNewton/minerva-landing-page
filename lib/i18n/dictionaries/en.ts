@@ -737,9 +737,11 @@ export const en: Dictionary = {
       google: {
         title: 'Connecting Google Calendar',
         steps: [
-          'In the same window, or in the Digital presence section of the company profile, press Connect next to Google Calendar.',
-          'Choose your Google account and allow MINERVA to see when you are busy and to add events.',
-          'You come back to MINERVA with "Connected" and your address. You can disconnect it from there too.',
+          'On MINERVA open Calendar and press "Connect Google Calendar" in the box at the top. It is also in "Your availability" and in the Digital presence section of the company profile.',
+          'Choose the Google account of the calendar you use for work.',
+          'If Google shows "Google hasn\'t verified this app", press Advanced and then "Go to minerva-app.website". This step is temporary, until Google has verified the app.',
+          'Tick both calendar permissions (see when you are busy and manage events) and press Continue.',
+          'You come back to MINERVA with "Google Calendar connected" and your address. You can disconnect it at any time from "Your availability".',
         ],
         note: 'MINERVA only reads whether a time is free or busy, never the titles or details of your appointments. Booked calls appear in the Google Calendar of the companies that connected one, and disappear if cancelled. Outlook will follow.',
       },
