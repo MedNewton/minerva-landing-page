@@ -743,7 +743,7 @@ export const it: Dictionary = {
         steps: [
           'Su MINERVA apri Calendario e premi "Collega Google Calendar" nel riquadro in alto. Lo trovi anche in "Le tue disponibilità" e nella sezione Presenza digitale del profilo aziendale.',
           "Scegli l'account Google del calendario che usi per lavoro.",
-          'Se Google mostra "Google non ha verificato questa app", premi Avanzate e poi "Vai a minerva-app.website". È un passaggio temporaneo, finché Google non ha verificato l'app.',
+          'Se Google mostra "Google non ha verificato questa app", premi Avanzate e poi "Vai a minerva-app.website". È un passaggio temporaneo, finché Google non avrà verificato l\'app.',
           'Spunta entrambe le autorizzazioni del calendario (vedere quando sei occupato e gestire gli eventi) e premi Continua.',
           'Torni su MINERVA con "Google Calendar collegato" e il tuo indirizzo. Puoi scollegarlo quando vuoi da "Le tue disponibilità".',
         ],
