@@ -749,6 +749,7 @@ export const it: Dictionary = {
         ],
         note: 'MINERVA legge solo se un orario è libero o occupato, non i titoli o i dettagli dei tuoi appuntamenti. Le call prenotate compaiono nel Google Calendar delle aziende che lo hanno collegato e spariscono se vengono annullate. Outlook arriverà più avanti.',
       },
+      videoTitle: 'Video: disponibilità, Google Calendar e prenotazione di una call, passo passo',
       see: {
         title: 'Cosa vede chi ti vuole incontrare',
         steps: [
