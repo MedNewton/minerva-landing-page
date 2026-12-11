@@ -739,11 +739,10 @@ export const en: Dictionary = {
         steps: [
           'On MINERVA open Calendar and press "Connect Google Calendar" in the box at the top. It is also in "Your availability" and in the Digital presence section of the company profile.',
           'Choose the Google account of the calendar you use for work.',
-          'If Google shows "Google hasn\'t verified this app", press Advanced and then "Go to minerva-app.website". This step is temporary, until Google has verified the app.',
-          'Tick both calendar permissions (see when you are busy and manage events) and press Continue.',
+          'Allow Minerva to see when you are busy and press Continue. Minerva never reads the details of your appointments.',
           'You come back to MINERVA with "Google Calendar connected" and your address. You can disconnect it at any time from "Your availability".',
         ],
-        note: 'MINERVA only reads whether a time is free or busy, never the titles or details of your appointments. Booked calls appear in the Google Calendar of the companies that connected one, and disappear if cancelled. Outlook will follow.',
+        note: 'MINERVA only reads whether a time is free or busy, never the titles or details of your appointments. Booked calls reach every participant by e-mail with an invitation to add to the calendar; if a call is cancelled, a cancellation follows. Outlook will follow.',
       },
       videoTitle: 'Video: availability, Google Calendar and booking a call, step by step',
       see: {
@@ -751,7 +750,7 @@ export const en: Dictionary = {
         steps: [
           'Your profile shows a "Call availability" box with the days and hours.',
           'Whoever presses "Book a meeting" picks a day and sees the free times, every half hour. Times outside your hours, calls already booked and, if connected, the events in your Google Calendar are left out.',
-          'They pick a time and a platform (Jitsi, Google Meet, Teams or Zoom) and send. You get a notification and the call appears in your Calendar.',
+          'They pick a time and a platform (Jitsi, Google Meet, Teams or Zoom) and send. You get the invitation by e-mail and the call appears in your Calendar on Minerva.',
         ],
       },
       example: {

@@ -88,12 +88,13 @@ Athena non raccoglie né tratta, nell'ambito del servizio, categorie particolari
 Se l'Utente sceglie di collegare il proprio Google Calendar alla Piattaforma, Athena riceve da Google, tramite le Google API e solo dopo l'autorizzazione esplicita dell'Utente nella schermata di consenso di Google, i seguenti dati:
 
 * l'indirizzo e-mail dell'account Google collegato, mostrato all'Utente per indicare quale calendario è collegato;
-* le fasce orarie in cui l'Utente risulta occupato (informazioni "libero/occupato"), senza titolo, descrizione, luogo o partecipanti degli appuntamenti;
-* la possibilità di creare nel calendario dell'Utente gli eventi relativi alle call prenotate su MINERVA e di cancellarli quando la call viene annullata. Athena non legge, modifica o cancella altri eventi del calendario.
+* le fasce orarie in cui l'Utente risulta occupato (informazioni "libero/occupato"), senza titolo, descrizione, luogo o partecipanti degli appuntamenti.
 
-Finalità: tali dati sono utilizzati esclusivamente per non proporre come prenotabili gli orari in cui l'Utente è occupato e per aggiungere al suo calendario le call fissate tramite la Piattaforma. Base giuridica: esecuzione del contratto su richiesta dell'Utente (art. 6, par. 1, lett. b GDPR).
+Athena non legge, crea, modifica o cancella eventi nel calendario dell'Utente. Le call prenotate su MINERVA sono inviate per e-mail con un invito in formato calendario (.ics), che l'Utente può aggiungere al proprio calendario.
 
-Conservazione e sicurezza: Athena conserva solo i token di accesso rilasciati da Google, l'indirizzo e-mail dell'account collegato e gli identificativi degli eventi creati da MINERVA, in archivi accessibili esclusivamente ai sistemi server della Piattaforma e non agli altri Utenti. Le informazioni "libero/occupato" sono lette al momento della prenotazione e non vengono memorizzate. I dati sono cancellati quando l'Utente scollega il calendario dalla Piattaforma o quando l'account aziendale viene eliminato. L'Utente può revocare l'accesso in qualsiasi momento anche dalla pagina https://myaccount.google.com/permissions.
+Finalità: tali dati sono utilizzati esclusivamente per non proporre come prenotabili gli orari in cui l'Utente è occupato. Base giuridica: esecuzione del contratto su richiesta dell'Utente (art. 6, par. 1, lett. b GDPR).
+
+Conservazione e sicurezza: Athena conserva solo i token di accesso rilasciati da Google e l'indirizzo e-mail dell'account collegato, in archivi accessibili esclusivamente ai sistemi server della Piattaforma e non agli altri Utenti. Le informazioni "libero/occupato" sono lette al momento della prenotazione e non vengono memorizzate. I dati sono cancellati quando l'Utente scollega il calendario dalla Piattaforma o quando l'account aziendale viene eliminato. L'Utente può revocare l'accesso in qualsiasi momento anche dalla pagina https://myaccount.google.com/permissions.
 
 Condivisione: i dati ricevuti da Google non sono venduti, non sono utilizzati per pubblicità, profilazione o per addestrare modelli di intelligenza artificiale e non sono trasferiti a terzi, salvo quanto necessario per erogare la funzionalità, per obblighi di legge o per la sicurezza della Piattaforma. Nessun dipendente o collaboratore di Athena accede a tali dati, salvo consenso dell'Utente, per motivi di sicurezza o per obblighi di legge.
 
@@ -238,7 +239,7 @@ I dati anagrafici di imprese provenienti da fonti pubbliche sono pubblicati nell
 
 ## **8.7 Dati di Google Calendar**
 
-I token di accesso a Google Calendar, l'indirizzo e-mail dell'account collegato e gli identificativi degli eventi creati da MINERVA sono conservati fino allo scollegamento del calendario o all'eliminazione dell'account aziendale, e poi cancellati. Le informazioni "libero/occupato" non vengono conservate.
+I token di accesso a Google Calendar e l'indirizzo e-mail dell'account collegato sono conservati fino allo scollegamento del calendario o all'eliminazione dell'account aziendale, e poi cancellati. Le informazioni "libero/occupato" non vengono conservate.
 
 # **9\. Sistemi di intelligenza artificiale, profiling e processi automatizzati**
 
