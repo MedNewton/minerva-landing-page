@@ -743,11 +743,10 @@ export const it: Dictionary = {
         steps: [
           'Su MINERVA apri Calendario e premi "Collega Google Calendar" nel riquadro in alto. Lo trovi anche in "Le tue disponibilità" e nella sezione Presenza digitale del profilo aziendale.',
           "Scegli l'account Google del calendario che usi per lavoro.",
-          'Se Google mostra "Google non ha verificato questa app", premi Avanzate e poi "Vai a minerva-app.website". È un passaggio temporaneo, finché Google non avrà verificato l\'app.',
-          'Spunta entrambe le autorizzazioni del calendario (vedere quando sei occupato e gestire gli eventi) e premi Continua.',
+          'Consenti a Minerva di vedere quando sei occupato e premi Continua. Minerva non legge i dettagli dei tuoi appuntamenti.',
           'Torni su MINERVA con "Google Calendar collegato" e il tuo indirizzo. Puoi scollegarlo quando vuoi da "Le tue disponibilità".',
         ],
-        note: 'MINERVA legge solo se un orario è libero o occupato, non i titoli o i dettagli dei tuoi appuntamenti. Le call prenotate compaiono nel Google Calendar delle aziende che lo hanno collegato e spariscono se vengono annullate. Outlook arriverà più avanti.',
+        note: 'MINERVA legge solo se un orario è libero o occupato, non i titoli o i dettagli dei tuoi appuntamenti. Le call prenotate arrivano a tutti i partecipanti per e-mail con l\'invito da aggiungere al calendario; se la call viene annullata arriva l\'annullamento. Outlook arriverà più avanti.',
       },
       videoTitle: 'Video: disponibilità, Google Calendar e prenotazione di una call, passo passo',
       see: {
@@ -755,7 +754,7 @@ export const it: Dictionary = {
         steps: [
           'Sul tuo profilo compare il riquadro "Disponibilità per le call", con giorni e orari.',
           'Chi preme "Prenota un meeting" sceglie il giorno e vede gli orari liberi, a intervalli di mezz\'ora. Restano fuori gli orari esterni alle tue fasce, le call già fissate e, se lo hai collegato, gli impegni del tuo Google Calendar.',
-          'Sceglie orario e piattaforma (Jitsi, Google Meet, Teams o Zoom) e invia. Ricevi una notifica e la call compare nel tuo Calendario.',
+          'Sceglie orario e piattaforma (Jitsi, Google Meet, Teams o Zoom) e invia. Ricevi l\'invito per e-mail e la call compare nel tuo Calendario su Minerva.',
         ],
       },
       example: {
