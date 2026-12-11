@@ -750,7 +750,9 @@ export const en: Dictionary = {
         steps: [
           'Your profile shows a "Call availability" box with the days and hours.',
           'Whoever presses "Book a meeting" picks a day and sees the free times, every half hour. Times outside your hours, calls already booked and, if connected, the events in your Google Calendar are left out.',
-          'They pick a time and a platform (Jitsi, Google Meet, Teams or Zoom) and send. You get the invitation by e-mail and the call appears in your Calendar on Minerva.',
+          'They pick a time and a platform. With Jitsi Meet the call link is created automatically. With Google Meet, Teams or Zoom, first create the meeting on that platform (there is a link to open it), copy its link and paste it into "Meeting link".',
+          'They press "Schedule meeting": the button turns on once day, time and link are set, and a line below says what is missing. Everyone gets the invitation by e-mail and the call appears in the Calendar on Minerva.',
+          'Booking a call with any company comes with the Premium plan (free for partners). On the other plans you can book a call with companies that contacted you.',
         ],
       },
       example: {
