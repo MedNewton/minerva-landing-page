@@ -754,7 +754,9 @@ export const it: Dictionary = {
         steps: [
           'Sul tuo profilo compare il riquadro "Disponibilità per le call", con giorni e orari.',
           'Chi preme "Prenota un meeting" sceglie il giorno e vede gli orari liberi, a intervalli di mezz\'ora. Restano fuori gli orari esterni alle tue fasce, le call già fissate e, se lo hai collegato, gli impegni del tuo Google Calendar.',
-          'Sceglie orario e piattaforma (Jitsi, Google Meet, Teams o Zoom) e invia. Ricevi l\'invito per e-mail e la call compare nel tuo Calendario su Minerva.',
+          'Sceglie l\'orario e la piattaforma. Con Jitsi Meet il link della call si crea da solo. Con Google Meet, Teams o Zoom crea prima la riunione sulla piattaforma (c\'è il link per aprirla), copia il link e incollalo nel campo "Link della riunione".',
+          'Preme "Pianifica riunione": il tasto si attiva quando giorno, orario e link sono a posto, e sotto c\'è scritto cosa manca. Tutti ricevono l\'invito per e-mail e la call compare nel Calendario su Minerva.',
+          'Prenotare una call con qualsiasi azienda è incluso nel piano Premium (gratuito per i partner). Con gli altri piani puoi prenotare una call con le aziende che ti hanno contattato.',
         ],
       },
       example: {
